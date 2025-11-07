@@ -1,0 +1,151 @@
+@font-face {
+	font-family: 'Norse';
+	src: url('../assests/fonts/Norse.woff2') format('woff2'),
+		url('../assests/fonts/Norse.woff') format('woff');
+	font-weight: normal;
+	font-style: normal;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: 'Roboto';
+	src: url('../assests/fonts/Roboto-Regular.woff2') format('woff2'),
+		url('../assests/fonts/Roboto-Regular.woff') format('woff');
+	font-weight: normal;
+	font-style: normal;
+	font-display: swap;
+}
+
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+body {
+	display: flex;
+	min-height: 100vh;
+}
+
+
+.left-panel {
+	flex: 0 0 35%;
+	background-image: url(../assests/images/calum-lewis-vA1L1jRTM70-unsplash.jpg);
+	background-size: cover;
+	background-position: center;
+	position: relative;
+}
+.left-panel .banner {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: center;
+	position: absolute;
+	top: 20%;
+	width: 100%;
+	height: 100px;
+	gap: 10px;
+	background: rgba(0, 0, 0, 0.6)
+}
+
+.banner img {
+	width: auto;
+	height: 90%;
+}
+
+.banner p {
+	color: #FFFFFF;
+	font-family: Norse, sans-serif;
+	font-size: 5rem;
+	font-weight: bold;
+}
+
+.top-section p {
+	font-weight: bold;
+	max-width: 60%;
+}
+.top-section p:last-child {
+	margin-top: 30px;
+}
+
+span[class="italic"] {
+	font-style: italic;
+}
+.main-content {
+	display: flex;
+	flex: 1;
+	flex-direction: column;
+	font-family: Roboto, sans-serif;
+}
+
+.main-content>* {
+	flex: 1;
+	padding-left: 30px;
+}
+
+.main-content>*:first-child {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+}
+
+.main-content .top-section,
+.main-content .bottom-section {
+	background-color: #f9fafb;
+}
+
+.main-content .middle-section {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	box-shadow: 0px 3px 2px rgba(0, 0, 0, 0.3);
+	z-index: 1;
+}
+
+.form-content .form-row {
+	display: flex;
+	margin-top: 10px;
+	gap: 20px;
+}
+
+.form-row p {
+	display: flex;
+	flex-direction: column;
+	gap: 1px;
+}
+
+form label {
+	font-weight: bold;
+	font-size: 0.5rem;
+}
+
+form input {
+	border: 1px solid lightgray;
+	border-radius: 2px;
+}
+form input:focus {
+	outline: none;
+}
+form input:focus-visible {
+	outline: 1px solid lightblue;
+	border-radius: 2px;
+	box-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3);
+}
+
+form input[type="password"]:invalid:not(:focus){
+	outline: 1px solid lightcoral;
+}
+
+.bottom-section {
+	padding-top: 25px;
+}
+
+.bottom-section button {
+	background-color: #e3dfdc;
+
+	border: 1px solid black;
+	border-radius: 5px;
+	padding: 5px 20px;
+	font-weight:bold;
+	margin-bottom: 25px;
+}
